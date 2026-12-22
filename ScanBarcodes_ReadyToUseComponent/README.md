@@ -47,14 +47,13 @@ You can get the IDs of all connected devices with `flutter devices`.
 
 **iOS:**
 
-Install Pods dependencies:
+Make sure Swift Package Manager support is enabled in Flutter (requires Xcode 15 or later):
 
 ```
-cd ios/
-pod install --repo-update
+flutter config --enable-swift-package-manager
 ```
 
-Open the **workspace**(!) `ios/Runner.xcworkspace` in Xcode and adjust the *Signing / Developer Account* settings. Then, build and run the app in Xcode.
+The iOS project uses Swift Package Manager, so packages are resolved automatically when building. Open the **workspace**(!) `ios/Runner.xcworkspace` in Xcode and adjust the *Signing / Developer Account* settings. Then, build and run the app in Xcode.
 
 > [!NOTE]
 >- The license string here grants a time-limited free trial which requires network connection to work.

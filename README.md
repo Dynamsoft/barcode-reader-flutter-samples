@@ -114,14 +114,13 @@ You can get the IDs of all connected devices by running `flutter devices` in the
 
 **iOS:**
 
-Before the app can run, the pods need to be installed first:
+Make sure Swift Package Manager support is enabled in Flutter (requires Xcode 15 or later):
 
 ```
-cd ios/
-pod install --repo-update
+flutter config --enable-swift-package-manager
 ```
 
-Once the pods are installed, it is recommended to run the iOS portion of the app via Xcode as such:
+The iOS project uses Swift Package Manager, and its packages are resolved automatically when building. To run the iOS portion of the app via Xcode:
 
 1. Open the generated **xcworkspace** (found at `ios/Runner.xcworkspace`) in Xcode 
 2. Access the *Signing & Capabilities* section of the project settings and ensure that it is configured correctly. 

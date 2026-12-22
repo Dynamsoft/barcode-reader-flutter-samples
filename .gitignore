@@ -1,5 +1,6 @@
 Podfile
 pubspec.lock
-.idea
+.idea/
+.openidea/
 
 build/
